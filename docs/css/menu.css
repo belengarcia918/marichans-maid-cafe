@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Fredoka:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap');
+
+:root {
+    --pink: #ffc2c7; --pink-soft: #fff0f1; --pink-deep: #ee929d;
+    --ink: #171313; --cream: #fffaf6; --muted: #827579;
+    --line: #f1dfe0; --shadow: 0 12px 30px rgba(89, 46, 53, .08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body { margin: 0; padding-bottom: 110px; background: #fffdfc; color: var(--ink); font-family: "Nunito Sans", sans-serif; }
+.site-header { background: #fff; border-bottom: 1px solid #f8e9e9; }
+.brand-logo { display: block; width: min(100%, 460px); max-height: 290px; object-fit: contain; margin: 0 auto; }
+.brand-subtitle { color: #775d62; font-family: "Bree Serif", serif; font-size: 1.15rem; font-weight: 400; letter-spacing: .03em; }
+.menu-container { max-width: 1100px; }
+.section-intro { padding: 48px 0 24px; }
+.eyebrow { display: inline-block; color: #a85d68; background: var(--pink-soft); border-radius: 5px; padding: 6px 15px; font-size: .78rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.page-title, .section-heading h2, .order-details h2 { font-family: "Fredoka", sans-serif; font-weight: 600; }
+.page-title { font-size: clamp(2.3rem, 6vw, 3.4rem); margin: 12px 0 4px; }
+.category-pill { color: var(--ink); border: 1px solid #f0cbd0; background: #fff; border-radius: 5px; padding: 9px 18px; font-weight: 800; transition: .2s ease; }
+.category-pill:hover, .category-pill:focus { background: var(--pink); border-color: var(--pink); color: var(--ink); transform: translateY(-2px); }
+.menu-section { margin: 0 0 58px; }
+.section-heading { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+.section-icon { width: 50px; height: 50px; display: grid; place-items: center; background: var(--pink-soft); border-radius: 6px; font-size: 1.5rem; color: #a85d68; }
+.section-icon i { line-height: 1; }
+.section-heading h2 { font-size: 2rem; margin: 0; }
+.section-heading p { margin: 0; color: var(--muted); font-family: "Bree Serif", serif; font-size: .95rem; }
+.product-card { overflow: hidden; border: 1px solid var(--line); border-radius: 7px; background: #fff; box-shadow: 0 5px 18px rgba(89,46,53,.045); transition: transform .2s ease, box-shadow .2s ease; }
+.product-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+.product-image-placeholder { height: 155px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: #b77b83; background: radial-gradient(circle at 50% 50%, rgba(255,194,199,.72) 0 36%, transparent 36.5%), repeating-linear-gradient(135deg, #fff8f7 0 12px, #fff2f1 12px 24px); }
+.product-image-placeholder > i { font-size: 2rem; line-height: 1; }
+.product-image-placeholder small { font-size: .75rem; font-weight: 800; }
+.product-info { padding: 17px; }
+.product-info h3 { font-size: 1.06rem; font-weight: 800; min-height: 2.6em; margin: 0 0 12px; }
+.product-bottom { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.product-price { font-size: 1.16rem; white-space: nowrap; }
+.add-button { border: 0; border-radius: 5px; background: var(--pink); color: var(--ink); padding: 8px 13px; font-size: .85rem; font-weight: 800; white-space: nowrap; }
+.add-button:hover, .add-button:focus { background: var(--pink-deep); color: var(--ink); }
+.combo-card { border-color: #edc0c6; }
+.combo-label { display: inline-block; color: #a65360; background: var(--pink-soft); border-radius: 4px; padding: 3px 9px; font-size: .67rem; font-weight: 900; letter-spacing: .12em; margin-bottom: 8px; }
+.combo-card .product-info h3 { min-height: 2.6em; }
+.combo-note { padding: 11px 15px; border-radius: 5px; background: #fff5f5; color: #8a5960; font-size: .9rem; font-weight: 700; }
+.site-footer { background: var(--pink-soft); color: #74545a; margin-top: 20px; }
+.site-footer p { font-family: "Bree Serif", serif; font-size: 1.15rem; font-weight: 400; }
+.site-footer small { color: #96777c; }
+.instagram-link { display: inline-flex; align-items: center; gap: 8px; color: #080808; text-decoration: none; font-weight: 700; transition: color .2s ease; }
+.instagram-link i { font-size: 1.4rem; }
+.instagram-link:hover { color: #ee929d; }
+.order-dock { position: fixed; z-index: 1030; bottom: 0; left: 0; right: 0; background: rgba(255,255,255,.97); border-top: 1px solid #efdbde; box-shadow: 0 -8px 28px rgba(70,37,43,.10); backdrop-filter: blur(12px); }
+.order-dock-toggle { width: 100%; min-height: 76px; display: flex; align-items: center; gap: 13px; border: 0; background: transparent; text-align: left; padding: 10px 0; }
+.order-dock-icon { width: 44px; height: 44px; display: grid; place-items: center; background: var(--pink-soft); border-radius: 6px; font-size: 1.3rem; color: #a85d68; }
+.order-dock-icon i { line-height: 1; }
+.order-dock-label { display: flex; flex-direction: column; line-height: 1.2; }
+.order-dock-label strong { font-family: "Fredoka", sans-serif; font-size: 1.12rem; }
+.order-dock-label small { color: var(--muted); margin-top: 4px; }
+.order-dock-total { margin-left: auto; font-family: "Fredoka", sans-serif; font-size: 1.45rem; font-weight: 600; }
+.order-chevron { color: #a75d68; font-size: 1.4rem; padding-left: 5px; }
+.order-details { border-top: 1px solid #f2e2e4; padding: 18px 0 22px; max-height: min(65vh, 520px); overflow-y: auto; }
+.order-details-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 13px; }
+.order-details h2 { font-size: 1.55rem; margin: 0; }
+.order-details-header p { color: var(--muted); font-size: .82rem; }
+.clear-order { border: 0; background: transparent; color: #a34e5c; text-decoration: underline; font-weight: 800; }
+.order-items { display: grid; gap: 9px; }
+.empty-order { color: var(--muted); padding: 10px 0; }
+.order-calculation { margin-top: 15px; padding-top: 13px; border-top: 1px dashed #e9cdd1; }
+.calculation-line { display: flex; justify-content: space-between; gap: 12px; padding: 4px 0; font-size: .9rem; }
+.discount-line { color: #32805d; }
+.total-line { border-top: 1px solid var(--line); margin-top: 8px; padding-top: 12px; font-weight: 900; font-size: 1.08rem; }
+.total-line strong { font-family: "Fredoka", sans-serif; font-size: 1.45rem; }
+.discount-hint { color: #8a686e; background: #fff5f5; border-radius: 5px; padding: 9px 11px; margin-top: 10px; font-size: .8rem; }
+.order-item-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid #eee; }
+.order-item-info { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.order-item-name { font-weight: 700; overflow-wrap: anywhere; }
+.order-item-unit-price { color: #777; font-size: .8rem; }
+.order-item-controls { display: flex; align-items: center; gap: 9px; }
+.quantity-button { width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; border: 1px solid #ee929d; background: #fff0f1; color: #080808; cursor: pointer; border-radius: 5px; transition: background .2s ease; }
+.quantity-button:hover { background: #ffc2c7; }
+.order-item-quantity { min-width: 18px; text-align: center; font-weight: 700; }
+.order-item-subtotal { min-width: 75px; text-align: right; white-space: nowrap; }
+@media (min-width: 768px) {
+    .product-image-placeholder { height: 175px; }
+    .order-dock .container { max-width: 960px; }
+}
+@media (max-width: 575.98px) {
+    .brand-logo { max-height: 235px; }
+    .section-intro { padding-top: 34px; }
+    .product-image-placeholder { height: 135px; }
+    .product-info { padding: 14px; }
+    .order-dock-total { font-size: 1.25rem; }
+    .order-details { max-height: 60vh; }
+}

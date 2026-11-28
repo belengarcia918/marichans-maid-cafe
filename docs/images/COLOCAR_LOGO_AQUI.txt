@@ -1,0 +1,1 @@
+Copiá tu logo original desde public/images/logo.png a esta carpeta y asegurate de que el nombre sea exactamente logo.png.
