@@ -42,12 +42,6 @@
                         class="d-block w-100"
                         alt="Promoción 2">
                 </div>
-
-                <!--<div class="carousel-item">
-                    <img src="{{ asset('images/carousel/paisaje.jpg') }}"
-                        class="d-block w-100"
-                        alt="Promoción 3">
-                </div>-->
             </div>
         </div>
     </div>
@@ -91,7 +85,7 @@
                             ['Té con leche (caliente/frío)', 2000],
                             ['Vaso de agua saborizada de naranja', 2000],
                             ['Vaso de Coca-Cola', 2200],
-                            ['Té de boba', 4000],
+                            ['Té de boba', 3500],
                         ] as $item)
 
                             <div class="producto-menu">
@@ -127,7 +121,7 @@
 
                         @foreach ([
                             ['Brownie con helado', 3500],
-                            ['Waffle con helado', 4000],
+                            ['Waffle con helado', 3500],
                             ['Pan relleno de dulce de leche', 3000],
                         ] as $item)
 
@@ -203,8 +197,8 @@
                         </p>
 
                         @foreach ([
-                            ['Café + brownie', 5000],
-                            ['Café + waffle', 5500],
+                            ['Café + brownie', 4500],
+                            ['Café + waffle', 5000],
                             ['Agua saborizada + 2 dumplings/onigiris', 5500],
                             ['Coca-Cola + 2 dumplings/onigiris', 5700],
                         ] as $item)
