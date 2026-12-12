@@ -56,7 +56,7 @@
     <!-- CONTENEDOR DE IMAGEN -->
     <section class="container my-4">
         <div class="imagen-banner">
-            <img src="{{ asset('images/menu_titulo.png') }}" alt="Menu">
+            <img src="{{ asset('images/menu_title.png') }}" alt="Menu">
         </div>
     </section>
 
